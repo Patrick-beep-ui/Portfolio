@@ -39,13 +39,13 @@
               {
                 "department": "Writing Studio & Tutoring Center",
                 "position": "Lead Developer",
-                "startDate": "Jan 2025",
+                "startDate": "Aug 2024",
                 "endDate": "May 2025",
                 "responsibilities": [
-                  "Led the end-to-end development of the department's internal system, overseeing architecture, implementation, and deployment.",
-                  "Designed and developed the backend architecture using Node.js, Express.js, and MySQL.",
-                  "Developed frontend features using React.js with a focus on scalability and UX.",
-                  "Implemented desktop virtualization using Electron.js."
+                  "Led the end-to-end development of a custom internal platform for the Tutoring Center Department, covering requirements gathering, architecture, implementation, and testing to centralize spreadsheet-based operations.",
+                  "Built the React frontend, Node.js/Express backend, JWT authentication, and MySQL database, supporting both administrative workflows and user-facing functionality.",
+                  "Collaborated directly with department stakeholders to translate operational requirements into maintainable product functionality.",
+                  "Developed tutor and student management, course availability, scheduling, appointments, tutoring session tracking, and automated administrative reporting."
                 ]
               },
               {
