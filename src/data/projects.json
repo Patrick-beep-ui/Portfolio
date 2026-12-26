@@ -63,7 +63,7 @@
                     "/img/projects/attira/attira_wardrobe_mockup.webp"
                 ],
                 "videos": [
-                    "/img/projects/attira/attira_walkthrough.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/attira/attira_walkthrough.mp4"
                 ],
                 "cover" : "/img/projects/attira/attira_feed_cover.webp"
             },
@@ -86,7 +86,7 @@
                     "/img/projects/tco/sessions_pool.webp"
                 ],
                 "videos": [
-                    "/img/projects/tco/Desktop.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/tco/Desktop.mp4"
                 ],
                 "cover" : "/img/projects/tco/login.webp"
             },
@@ -106,11 +106,11 @@
                     "/img/projects/kure/Project_Structure.webp"
                 ],
                 "videos": [
-                    "/img/projects/kure/consulta_por.mp4",
-                    "/img/projects/kure/consulta_por_rol.mp4",
-                    "/img/projects/kure/condicion_medicamentos.mp4",
-                    "/img/projects/kure/dias_disponibles.mp4",
-                    "/img/projects/kure/horario_disponible.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/kure/consulta_por.mp4",
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/kure/consulta_por_rol.mp4",
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/kure/condicion_medicamentos.mp4",
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/kure/dias_disponibles.mp4",
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/kure/horario_disponible.mp4"
 
                 ],
                 "cover" : "/img/projects/kure/KURE_IDE.webp"
@@ -214,7 +214,7 @@
                     "/img/projects/websites/attira/attira_website_our_blog_section.webp"
                 ],
                 "videos": [
-                    "/img/projects/websites/attira/attira_website_demo.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/websites/attira/attira_website_demo.mp4"
                 ],
                 "cover" : "/img/projects/websites/attira/attira_website_hero.webp"
             },
@@ -367,7 +367,7 @@
 
                 ],
                 "videos": [
-                    "/img/projects/sign_language/demo.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/sign_language/demo.mp4"
                 ],
                 "cover" : "/img/projects/sign_language/sign_language_recognition.webp"
             },
@@ -386,7 +386,7 @@
 
                 ],
                 "videos": [
-                    "/img/projects/spotify_guard/demo.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/spotify_guard/demo.mp4"
                 ],
                 "cover" : "/img/projects/spotify_guard/logs.webp"
             },
@@ -424,7 +424,7 @@
                     "/img/projects/scrapper/leads_b3.webp"
                 ],
                 "videos": [
-                    "/img/projects/scrapper/leads_demo.mp4"
+                    "https://rjydrewgp7c8zlwd.public.blob.vercel-storage.com/img/projects/scrapper/leads_demo.mp4"
                 ],
                 "cover" : "/img/projects/scrapper/scrapper_results.webp"
             },
